@@ -7,12 +7,15 @@ public class Alumno extends Persona{
         super(cedula,nombre);
         this.universidad = universidad;
     }
+
     public String getUniversidad() {
         return universidad;
     }
+
     public void setUniversidad(String universidad) {
         this.universidad = universidad;
     }
+
     @Override
     public String toString() {
         return super.toString() + "Universidad: " + universidad + "\n";
